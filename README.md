@@ -6,7 +6,7 @@
 
 ## 📖 About EasyTabs
 
-EasyTabs is a NuGet Package Chrome or Chromium Style Tabs for forms
+EasyTabs is a NuGet Package Chrome or Chromium Style Tabs for forms. Library to enable .NET WinForms apps to easily render a set of tabs in their titlebar space, similar to Chrome, Firefox, Edge, etc.
 
 ## 📸 Screenshots
 
