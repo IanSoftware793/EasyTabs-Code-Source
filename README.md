@@ -176,7 +176,7 @@ namespace YOUR_APPLICATION_NAMESPACE
 
 # or make a browser in this video (By Kim Too)
 
-[![Watch on YouTube](https://i.sstatic.net/1XXXd.png)]([https://www.youtube.com/watch?v=YMX7uD2tqE0](https://youtu.be/hGA-DIdkfJM?si=6c9Z2_rqXYd8qbHm))
+[![Watch on YouTube]([https://www.youtube.com/watch?v=YMX7uD2tqE0](https://youtu.be/hGA-DIdkfJM?si=6c9Z2_rqXYd8qbHm))
 
 ## 🛠️ Technologies
 
