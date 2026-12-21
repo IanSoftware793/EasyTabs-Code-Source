@@ -41,6 +41,7 @@ EasyTabsBrowser/
 
 # Form1.cs:
 
+```csharp
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -78,9 +79,11 @@ namespace Sandbox
         }
     }
 }
+```
 
 # AppContainer.cs:
 
+```csharp
 using System;
 // Use EasyTabs
 using EasyTabs;
@@ -115,9 +118,11 @@ namespace YOUR_APPLICATION_NAMESPACE
         // The rest of the events in your app here if you need to .....
     }
 }
+```
 
 # Program.cs
 
+```
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -162,6 +167,8 @@ namespace YOUR_APPLICATION_NAMESPACE
         }
     }
 }
+
+```
 
 # And you re done!
 
