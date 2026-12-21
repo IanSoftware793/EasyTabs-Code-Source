@@ -176,7 +176,7 @@ namespace YOUR_APPLICATION_NAMESPACE
 
 # or make a browser in this video (By Kim Too)
 
-[![Watch Video](https://img.youtube.com/vi/YMX7uD2tqE0/maxresdefault.jpg)](https://www.youtube.com/watch?v=YMX7uD2tqE0)
+[![Watch Video]([https://lstratman.github.io/EasyTabs/images/screenshots/repositioning.png])(https://www.youtube.com/watch?v=YMX7uD2tqE0)
 
 ## 🛠️ Technologies
 
